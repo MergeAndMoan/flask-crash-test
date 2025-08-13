@@ -1,0 +1,11 @@
+services:
+  mergeandmoan-app:
+    image: mergeandmoan/flask-app
+    ports:
+      - "5001:5000"
+    environment:
+      NAME_VAR: Gagan
+      DATA_MOUNT_PATH: /abc/name.txt
+    volumes:
+      - ./yyy:/abc
+    restart: always
